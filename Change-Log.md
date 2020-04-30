@@ -113,7 +113,7 @@
 * Anonymous Application Statistics
 * Error reporting improvement in Lightning component
 
-# 1.57 MAJOR VERSION (to 1.57.2)
+# 1.57 (to 1.57.2)
 1/15/2020 to 2/4/2020
 
 * Lightning Web Components for Highlighting, Release 1
