@@ -17,7 +17,7 @@
 
 * Percent sign fix
 
-# 1.36
+# 1.36 MAJOR VERSION
 8/25/2018
 
 * Long Text restrictions
@@ -31,6 +31,93 @@
 * new test classes
 * fix for URL font color
 * Speed optimizations
+
+# 1.38
+9/27/2018
+
+* Removal of the "Edit Layout" for speed considerations
+
+# 1.40
+10/29/2018
+
+* Updates to Edit and Detail of Lightning Component
+
+# 1.43 (to 1.43.2)
+2/19/2019 to 3/13/2019
+
+* Fix to update "&&" for new Filters	
+
+# 1.46 (to 1.46.1)
+3/13/2019 to 3/19/2019
+
+* Speed Improvements - Layout object
+* Fix for child object with no OwnerID in Lightning
+
+# 1.47 (to 1.47.3)
+3/19/2019 to 3/26/2019
+
+* Streamlining Improvements in Lightning Component
+
+# 1.48
+4/1/2019
+
+* Severe Streamlining and Memory Usage Code Rewrite
+
+# 1.50 (to 1.50.2)
+4/23/2019 to 5/1/2019
+
+* Refresh and Fix Button for Highlighter Actions
+* Image fixes
+* Refresh Layout button
+* Error Message clarification
+* Logo on Lightning Component
+
+# 1.51 (to 1.51.4)
+5/6/2019 to 5/22/2019
+
+* Layout Sync for Non-Metadata Users
+* Refresh Layout Button updates
+
+# 1.52 (to 1.52.4)
+5/20/2019 to 5/25/2019
+
+* Inline editing for the Lightning Component
+* Speed Improvements
+* Code Reduction for Speed
+
+# 1.53 (to 1.53.4)
+6/20/2019 to 9/27/2019
+
+* Lightning Configure Page
+* Formula Field Filters and Colors
+* Automatic Font Colors
+* Speed Improvements	
+
+# 1.54 (to 1.54.12)
+10/1/2019 to 10/31/2019
+
+* Setup Options
+* Setup Fixes
+* Hide Logo and Button
+* Lightning Component support for Custom Links on the Layout
+
+# 1.55 (to 1.55.8)
+11/1/2019 to 11/11/2019
+
+* Lightning Background Options
+* Speed Improvements
+
+# 1.56 (to 1.56.2)
+11/22/2019 to 1/8/2020
+
+* Anonymous Application Statistics
+* Error reporting improvement in Lightning component
+
+# 1.57 MAJOR VERSION (to 1.57.2)
+1/15/2020 to 2/4/2020
+
+* Lightning Web Components for Highlighting, Release 1
+* Setup page tweaks
 
 
 
