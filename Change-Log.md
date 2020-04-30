@@ -119,5 +119,39 @@
 * Lightning Web Components for Highlighting, Release 1
 * Setup page tweaks
 
+# 2.0 MAJOR VERSION (to 2.0.7)
+2/4/2020 to 2/24/2020
 
+* Highlighter Now with Lightning Support (LWC), Release 2
+* Layout Sync Batch Improvements
+* Removed unnecessary components from Lightning page editor
+* Alignment updates with Aura and LW components
+
+# 2.1 (to 2.1.5)
+3/3/2020 to 3/20/2020
+
+* Group and Professional edition support
+* Address Maps in LWC
+* Security improvements	
+* Apex classes updated in the Permission Set
+* Filtering of Fields in the Configuration page
+* Configure page, sorting of objects and fields when creating an action
+* Details links fixes
+
+# 2.2 (to 2.2.1)
+4/3/2020 to 4/10/2020
+
+* Link field Hover functionality (ALPHA)
+
+# 2.3
+4/10/2020
+
+* LWC spacing fix
+* field fixes in Actions
+
+# 2.4 MAJOR VERSION (to 2.4.1)
+4/28/2020 to 4/29/2020
+
+* LWC Field Help Tips
+* Security Scan Fixes
 
