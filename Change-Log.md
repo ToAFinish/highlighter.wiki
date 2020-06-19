@@ -149,8 +149,8 @@
 * LWC spacing fix
 * field fixes in Actions
 
-# 2.4 MAJOR VERSION (to 2.4.1)
-4/28/2020 to 4/29/2020
+# 2.4 MAJOR VERSION (to 2.4.2)
+4/28/2020 to 6/19/2020
 
 * LWC Field Help Tips
 * Security Scan Fixes
