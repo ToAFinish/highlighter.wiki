@@ -149,9 +149,11 @@
 * LWC spacing fix
 * field fixes in Actions
 
-# 2.4 MAJOR VERSION (to 2.4.2)
-4/28/2020 to 6/19/2020
+# 2.4 MAJOR VERSION (to 2.4.6)
+4/28/2020 to 6/30/2020
 
 * LWC Field Help Tips
 * Security Scan Fixes
+* Refresh button on admin calls Apex sync jobs
+* Speed improvements for regular users
 
