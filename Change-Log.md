@@ -157,3 +157,9 @@
 * Refresh button on admin calls Apex sync jobs
 * Speed improvements for regular users
 
+# 2.5 (to 2.5.2)
+9/9/2020 to 9/17/2020
+
+* Security improvements
+* Locking fields used in Highlights and Filters
+* License expiration for suspended accounts
