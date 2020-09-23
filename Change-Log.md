@@ -163,3 +163,9 @@
 * Security improvements
 * Locking fields used in Highlights and Filters
 * License expiration for suspended accounts
+
+# 2.6 
+9/23/2020
+
+* Updates for the Security Review recommendations
+
