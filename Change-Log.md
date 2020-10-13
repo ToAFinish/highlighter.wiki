@@ -164,8 +164,8 @@
 * Locking fields used in Highlights and Filters
 * License expiration for suspended accounts
 
-# 2.6 
-9/23/2020
+# 2.6 (to 2.6.8)
+9/23/2020 to 10/13/2020
 
 * Updates for the Security Review recommendations
-
+* Formula and null field value handling improvements
