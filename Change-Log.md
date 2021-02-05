@@ -176,3 +176,5 @@
 
 * Further Security Review and Automated Scan updates
 * Monthly anonymous stats improvements
+* Annual Updates on pages
+* Twitter page deprecation
