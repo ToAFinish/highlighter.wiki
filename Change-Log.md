@@ -164,9 +164,15 @@
 * Locking fields used in Highlights and Filters
 * License expiration for suspended accounts
 
-# 2.6 (to 2.6.12)
-9/23/2020 to 12/11/2020
+# 2.6 (to 2.6.13)
+9/23/2020 to 12/31/2020
 
 * Updates for the Security Review recommendations
 * Formula and null field value handling improvements
 * Edit screen fixes for Compact mode in Lightning
+
+# 2.7 (to 2.7.5)
+12/16/2020 to 2/3/2021
+
+* Further Security Review and Automated Scan updates
+* Monthly anonymous stats improvements
