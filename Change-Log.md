@@ -171,10 +171,16 @@
 * Formula and null field value handling improvements
 * Edit screen fixes for Compact mode in Lightning
 
-# 2.7 (to 2.7.5)
-12/16/2020 to 2/3/2021
+# 2.7 MAJOR RELEASE (to 2.7.6)
+12/16/2020 to 2/10/2021
 
 * Further Security Review and Automated Scan updates
 * Monthly anonymous stats improvements
 * Annual Updates on pages
 * Twitter page deprecation
+
+# 2.9 MAJOR RELEASE (to 2.9.1)
+2/11/2021
+
+* Further Security Review improvements
+* New Highlighter NonAdmin permission set for non-admin Highlighter users
