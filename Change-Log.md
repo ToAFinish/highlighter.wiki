@@ -179,8 +179,14 @@
 * Annual Updates on pages
 * Twitter page deprecation
 
-# 2.9 MAJOR RELEASE (to 2.9.1)
-2/11/2021
+# 2.9 MAJOR RELEASE (to 2.9.6)
+2/11/2021 to 4/16/2021
 
 * Further Security Review improvements
 * New Highlighter NonAdmin permission set for non-admin Highlighter users
+
+# 2.11 LIMITED RELEASE (to 2.11.1)
+4/12/2021 to 4/16/2021
+
+* New Lightning Insert/Edit Component
+
