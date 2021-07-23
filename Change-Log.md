@@ -185,8 +185,8 @@
 * Further Security Review improvements
 * New Highlighter NonAdmin permission set for non-admin Highlighter users
 
-# 2.11 MAJOR RELEASE (to 2.11.8)
-4/12/2021 to 7/22/2021
+# 2.11 MAJOR RELEASE (to 2.11.9)
+4/12/2021 to 7/23/2021
 
 * New Lightning Insert/Edit Component
 * New Implementation Guide Version (Classic now in separate document)
