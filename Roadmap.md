@@ -1,5 +1,7 @@
 # 2021 Q3/Q4 ROADMAP
 
+8-minute video presentation: https://www.loom.com/share/b3f30c30c34a428bb1fcdbc428e2ff41
+
 1. Highlighting Related Record Components on Lightning pages, so that if you have, for example, a component of Account fields embedded in a Contact Lightning page, you would be able to highlight those fields.
 
 1. Ability to hide or highlight entire sections of the page layout.
