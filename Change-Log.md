@@ -185,10 +185,48 @@
 * Further Security Review improvements
 * New Highlighter NonAdmin permission set for non-admin Highlighter users
 
-# 2.11 MAJOR RELEASE (to 2.11.11)
-4/12/2021 to 8/16/2021
+# 2.11 MAJOR RELEASE (to 2.11.36)
+4/12/2021 to 11/8/2022
 
 * New Lightning Insert/Edit Component
 * New Implementation Guide Version (Classic now in separate document)
 * Support for LWC in UI languages other than English
 * Multiple security adjustments based on security scans
+
+# 2.12 MAJOR RELEASE (to 2.12.22)
+9/22/2022 to 10/29/2024
+
+* Addressing Security Scan issues
+* Update of Free elements to work as described
+* Version # on Configure page
+* Misc fixes
+* UI Updates around custom CSS
+* Hide maps on blank address
+* Fixes for classic after latest salesforce update
+* Revenue field updates fix
+* Fix for Layout sync issue for non-admin users
+* Edit/New button issue with Status 302
+* Missing Refresh button issue in some orgs
+
+
+# 2.13 MAJOR RELEASE (to 2.13.10)
+11/4/2024 to 12/1/2025
+
+* Fixed Error when saving the Lighting Record Page
+* Fixed Error allowing saving action with no field
+* Fixed CPU time limit error on pages with 90+ actions
+* Fixed limits on Classic Highlighter page to match Lightning
+* UI improvements around help text and labels
+* Addressing Security Scan issues
+* Fix bug with inline editing
+
+# 3.0 MAJOR RELEASE (to 3.0.9)
+11/21/2025 to 12/9/2025
+
+* New "Containers" for grouping Actions by Object/Field/Type
+* Update to Our Apps, Contact Us pages
+* Fresh branding on pages
+* New Implementation Guide
+* Fix for deletion of action sometimes blanking out Configure page
+* Update to latest Salesforce v60 API for most components
+
