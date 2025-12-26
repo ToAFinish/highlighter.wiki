@@ -220,8 +220,8 @@
 * Addressing Security Scan issues
 * Fix bug with inline editing
 
-# 3.0 MAJOR RELEASE (to 3.0.9)
-11/21/2025 to 12/9/2025
+# 3.0 MAJOR RELEASE (to 3.0.10)
+11/21/2025 to 12/26/2025
 
 * New "Containers" for grouping Actions by Object/Field/Type
 * Update to Our Apps, Contact Us pages
@@ -229,4 +229,4 @@
 * New Implementation Guide
 * Fix for deletion of action sometimes blanking out Configure page
 * Update to latest Salesforce v60 API for most components
-
+* Made Free for all going into 2026
