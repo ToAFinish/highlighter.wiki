@@ -220,8 +220,8 @@
 * Addressing Security Scan issues
 * Fix bug with inline editing
 
-# 3.0 MAJOR RELEASE (to 3.0.11)
-11/21/2025 to 11/2/2026
+# 3.0 MAJOR RELEASE (to 3.0.14)
+11/21/2025 to 9/4/2026
 
 * New "Containers" for grouping Actions by Object/Field/Type
 * Update to Our Apps, Contact Us pages
@@ -231,3 +231,5 @@
 * Update to latest Salesforce v60 API for most components
 * Made Free for all going into 2026
 * Security improvements
+* Fixed translation issue for profiles
+
