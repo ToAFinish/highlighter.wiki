@@ -220,8 +220,8 @@
 * Addressing Security Scan issues
 * Fix bug with inline editing
 
-# 3.0 MAJOR RELEASE (to 3.0.14)
-11/21/2025 to 9/4/2026
+# 3.0 MAJOR RELEASE (to 3.0.17)
+11/21/2025 to 10/8/2026
 
 * New "Containers" for grouping Actions by Object/Field/Type
 * Update to Our Apps, Contact Us pages
@@ -232,4 +232,5 @@
 * Made Free for all going into 2026
 * Security improvements
 * Fixed translation issue for profiles
-
+* Pointed to online implementation guide
+* Pointed to online contact us page
