@@ -234,3 +234,5 @@
 * Fixed translation issue for profiles
 * Pointed to online implementation guide
 * Pointed to online contact us page
+
+Change Log Moving to: https://www.toafinish.com/support/changes/highlighter/
